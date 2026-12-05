@@ -1,0 +1,17 @@
+{
+  "checked": "2026-12-05",
+  "checks": {
+    "five_complete_html_pages": true,
+    "unique_ids_internal_links_and_local_assets": true,
+    "all_232_original_entries_match_snapshot_and_sha256": true,
+    "all_232_entries_rechecked_against_live_CCI": true,
+    "three_clean_creed_readers_exact": true,
+    "all_seven_inline_confession_blocks_exact": true,
+    "complete_35_scripture_verses_match_saved_reading": true,
+    "three_sermon_points_and_24_expanded_answers": true,
+    "eight_quiz_questions_and_six_story_nodes": true,
+    "responsive_breakpoints_and_reduced_motion": true,
+    "no_old_project_metadata_or_credentials_in_public_files": true
+  },
+  "browser_report": "qa/browser-report.json"
+}

@@ -1,0 +1,253 @@
+{
+  "checked": "2026-12-05",
+  "performed": true,
+  "method": "Actual in-app browser viewport geometry, visual screenshots and UI interactions",
+  "responsiveMatrix": [
+    {
+      "actualWidth": 320,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "index.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sectionSiblingOverlaps": 0,
+      "sections": 14,
+      "width": 320
+    },
+    {
+      "actualWidth": 390,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "index.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sectionSiblingOverlaps": 0,
+      "sections": 14,
+      "width": 390
+    },
+    {
+      "actualWidth": 768,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "index.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sectionSiblingOverlaps": 0,
+      "sections": 14,
+      "width": 768
+    },
+    {
+      "actualWidth": 1440,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "index.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sectionSiblingOverlaps": 0,
+      "sections": 14,
+      "width": 1440
+    },
+    {
+      "actualWidth": 320,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-apostles.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 320
+    },
+    {
+      "actualWidth": 390,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-apostles.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 390
+    },
+    {
+      "actualWidth": 768,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-apostles.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 768
+    },
+    {
+      "actualWidth": 1440,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-apostles.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 1440
+    },
+    {
+      "actualWidth": 320,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-nicene.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 320
+    },
+    {
+      "actualWidth": 390,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-nicene.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 390
+    },
+    {
+      "actualWidth": 768,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-nicene.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 768
+    },
+    {
+      "actualWidth": 1440,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-nicene.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 1440
+    },
+    {
+      "actualWidth": 320,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-athanasian.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 320
+    },
+    {
+      "actualWidth": 390,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-athanasian.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 390
+    },
+    {
+      "actualWidth": 768,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-athanasian.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 768
+    },
+    {
+      "actualWidth": 1440,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "reader-athanasian.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 0,
+      "width": 1440
+    },
+    {
+      "actualWidth": 320,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "library.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 6,
+      "width": 320
+    },
+    {
+      "actualWidth": 390,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "library.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 6,
+      "width": 390
+    },
+    {
+      "actualWidth": 768,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "library.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 6,
+      "width": 768
+    },
+    {
+      "actualWidth": 1440,
+      "brokenImages": 0,
+      "clippedTextBlocks": 0,
+      "file": "library.html",
+      "headerOverlap": false,
+      "overflow": false,
+      "sections": 6,
+      "width": 1440
+    }
+  ],
+  "allResponsiveChecksPass": true,
+  "interactions": {
+    "tocOpenedAndJumpClosed": true,
+    "anchorHeadingClearOfStickyHeader": true,
+    "all24AnswersCollapsedAndExpanded": true,
+    "eightCorrectQuizAnswers": true,
+    "wrongAnswerCorrection": true,
+    "perspectiveSwitch": "中保：摩西有限，基督足够",
+    "storyNodeSelection": "终局 · 神与百姓永远同住",
+    "storyAutoplayAdvanced": true,
+    "storyAutoplayStopped": true,
+    "darkThemeAndLargeFontNoOverflowAt390px": true,
+    "reviewProgressPersisted": true,
+    "reviewStateReset": true
+  },
+  "creedChecks": [
+    {
+      "name": "apostles",
+      "revealed": true,
+      "keyboard": true,
+      "originalUnchanged": true
+    },
+    {
+      "name": "nicene",
+      "revealed": true,
+      "keyboard": true,
+      "originalUnchanged": true
+    },
+    {
+      "name": "athanasian",
+      "revealed": true,
+      "keyboard": true,
+      "originalUnchanged": true
+    }
+  ],
+  "consoleErrorsAndWarnings": [],
+  "screenshots": [
+    "qa/desktop.jpg",
+    "qa/mobile.jpg",
+    "qa/mobile-sermon.jpg"
+  ],
+  "limitations": "Physical device coverage, actual synthesized audio and physical print pagination are not claimed."
+}

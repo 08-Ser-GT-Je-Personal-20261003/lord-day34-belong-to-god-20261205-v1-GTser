@@ -1,0 +1,9 @@
+{
+  "name": "lord-day34-belong-to-god-20261205-v1-gtser",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python build.py",
+    "preview": "python -m http.server 4194 -d dist"
+  }
+}
