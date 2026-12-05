@@ -1,0 +1,546 @@
+{
+  "checked": "2026-12-05",
+  "version": "v1.0.0",
+  "repo": "https://github.com/08-Ser-GT-Je-Personal-20261003/lord-day34-belong-to-god-20261205-v1-GTser",
+  "content_commit": "bdd3b408a7dad4e06f089122fa1b1b06478988ba",
+  "public_urls": {
+    "github_pages": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/",
+    "surge": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/"
+  },
+  "github_pages_successful_workflow": {
+    "conclusion": "success",
+    "databaseId": 47516438465,
+    "headSha": "bdd3b408a7dad4e06f089122fa1b1b06478988ba",
+    "status": "completed"
+  },
+  "http_checks": [
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/",
+      "local_file": "index.html",
+      "status": 200,
+      "normalized_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "local_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/app.js",
+      "local_file": "app.js",
+      "status": 200,
+      "normalized_sha256": "baa8a15e4bb1cecff0768cfa0f73b9ca4b2a256037b0f0c86bb40f1a9d47fbf5",
+      "local_sha256": "baa8a15e4bb1cecff0768cfa0f73b9ca4b2a256037b0f0c86bb40f1a9d47fbf5",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/index.html",
+      "local_file": "index.html",
+      "status": 200,
+      "normalized_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "local_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/lesson.css",
+      "local_file": "lesson.css",
+      "status": 200,
+      "normalized_sha256": "ac74c4e261ae214f64f9096b8d1669a697a9516f80ba9aa6b3fd882e579eb6c6",
+      "local_sha256": "ac74c4e261ae214f64f9096b8d1669a697a9516f80ba9aa6b3fd882e579eb6c6",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/library.html",
+      "local_file": "library.html",
+      "status": 200,
+      "normalized_sha256": "85f7735f9d205786256d4e9eb080d6ce347b34c9cb1a0550a0ec9c48bcccbf27",
+      "local_sha256": "85f7735f9d205786256d4e9eb080d6ce347b34c9cb1a0550a0ec9c48bcccbf27",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/reader-apostles.html",
+      "local_file": "reader-apostles.html",
+      "status": 200,
+      "normalized_sha256": "0ac9aa0fc789a978f048740a5c01699249e9100b5978f1796f5261a6c3ddb136",
+      "local_sha256": "0ac9aa0fc789a978f048740a5c01699249e9100b5978f1796f5261a6c3ddb136",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/reader-athanasian.html",
+      "local_file": "reader-athanasian.html",
+      "status": 200,
+      "normalized_sha256": "aca38eeaae1013db12516099d334bc06576e7396b90d420d0ce6b767c72ccd7c",
+      "local_sha256": "aca38eeaae1013db12516099d334bc06576e7396b90d420d0ce6b767c72ccd7c",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/reader-nicene.html",
+      "local_file": "reader-nicene.html",
+      "status": 200,
+      "normalized_sha256": "823c018ffa3f464baf12d8a7b23a0c3ea9b17b9245d0f5082a4d9b4df7787f2a",
+      "local_sha256": "823c018ffa3f464baf12d8a7b23a0c3ea9b17b9245d0f5082a4d9b4df7787f2a",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/source-verification.json",
+      "local_file": "source-verification.json",
+      "status": 200,
+      "normalized_sha256": "8a461ba6bcd3a629f4674f34c294a9b0aeb3424ad73b6e5a39a78a0a5e02a05c",
+      "local_sha256": "8a461ba6bcd3a629f4674f34c294a9b0aeb3424ad73b6e5a39a78a0a5e02a05c",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/study-data.js",
+      "local_file": "study-data.js",
+      "status": 200,
+      "normalized_sha256": "aef8eada6ed993d7ec8c539b34f757ac5d40d6d5e1786843e4c121c3dcc2b089",
+      "local_sha256": "aef8eada6ed993d7ec8c539b34f757ac5d40d6d5e1786843e4c121c3dcc2b089",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/style.css",
+      "local_file": "style.css",
+      "status": 200,
+      "normalized_sha256": "660d1a7c9d2152a17ab37af62dc9ac92a7ccaf9b3c9d974eb0f773b7d25295b4",
+      "local_sha256": "660d1a7c9d2152a17ab37af62dc9ac92a7ccaf9b3c9d974eb0f773b7d25295b4",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/assets/exodus-map.svg",
+      "local_file": "assets/exodus-map.svg",
+      "status": 200,
+      "normalized_sha256": "32c031fdaf25080b6bd9d600f50466c46f20b104f7314bdecbd2bf6b94480688",
+      "local_sha256": "32c031fdaf25080b6bd9d600f50466c46f20b104f7314bdecbd2bf6b94480688",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/assets/mark.svg",
+      "local_file": "assets/mark.svg",
+      "status": 200,
+      "normalized_sha256": "c928332e8a66bfa563709cc7e3f90492d2b20a4330bcbe8dde43eda038189ed9",
+      "local_sha256": "c928332e8a66bfa563709cc7e3f90492d2b20a4330bcbe8dde43eda038189ed9",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "github_pages",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/assets/mountain.svg",
+      "local_file": "assets/mountain.svg",
+      "status": 200,
+      "normalized_sha256": "8996e90775bf9dcecb16def486bcab492603e1242afb1ee64f0b133d9bfd5be9",
+      "local_sha256": "8996e90775bf9dcecb16def486bcab492603e1242afb1ee64f0b133d9bfd5be9",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/",
+      "local_file": "index.html",
+      "status": 200,
+      "normalized_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "local_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/app.js",
+      "local_file": "app.js",
+      "status": 200,
+      "normalized_sha256": "baa8a15e4bb1cecff0768cfa0f73b9ca4b2a256037b0f0c86bb40f1a9d47fbf5",
+      "local_sha256": "baa8a15e4bb1cecff0768cfa0f73b9ca4b2a256037b0f0c86bb40f1a9d47fbf5",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/index.html",
+      "local_file": "index.html",
+      "status": 200,
+      "normalized_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "local_sha256": "a371ce8c21a5336ac0d2a8b3c9ba0170525157257840d24bec93bfe4fa097590",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/lesson.css",
+      "local_file": "lesson.css",
+      "status": 200,
+      "normalized_sha256": "ac74c4e261ae214f64f9096b8d1669a697a9516f80ba9aa6b3fd882e579eb6c6",
+      "local_sha256": "ac74c4e261ae214f64f9096b8d1669a697a9516f80ba9aa6b3fd882e579eb6c6",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/library.html",
+      "local_file": "library.html",
+      "status": 200,
+      "normalized_sha256": "85f7735f9d205786256d4e9eb080d6ce347b34c9cb1a0550a0ec9c48bcccbf27",
+      "local_sha256": "85f7735f9d205786256d4e9eb080d6ce347b34c9cb1a0550a0ec9c48bcccbf27",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/reader-apostles.html",
+      "local_file": "reader-apostles.html",
+      "status": 200,
+      "normalized_sha256": "0ac9aa0fc789a978f048740a5c01699249e9100b5978f1796f5261a6c3ddb136",
+      "local_sha256": "0ac9aa0fc789a978f048740a5c01699249e9100b5978f1796f5261a6c3ddb136",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/reader-athanasian.html",
+      "local_file": "reader-athanasian.html",
+      "status": 200,
+      "normalized_sha256": "aca38eeaae1013db12516099d334bc06576e7396b90d420d0ce6b767c72ccd7c",
+      "local_sha256": "aca38eeaae1013db12516099d334bc06576e7396b90d420d0ce6b767c72ccd7c",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/reader-nicene.html",
+      "local_file": "reader-nicene.html",
+      "status": 200,
+      "normalized_sha256": "823c018ffa3f464baf12d8a7b23a0c3ea9b17b9245d0f5082a4d9b4df7787f2a",
+      "local_sha256": "823c018ffa3f464baf12d8a7b23a0c3ea9b17b9245d0f5082a4d9b4df7787f2a",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/source-verification.json",
+      "local_file": "source-verification.json",
+      "status": 200,
+      "normalized_sha256": "8a461ba6bcd3a629f4674f34c294a9b0aeb3424ad73b6e5a39a78a0a5e02a05c",
+      "local_sha256": "8a461ba6bcd3a629f4674f34c294a9b0aeb3424ad73b6e5a39a78a0a5e02a05c",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/study-data.js",
+      "local_file": "study-data.js",
+      "status": 200,
+      "normalized_sha256": "aef8eada6ed993d7ec8c539b34f757ac5d40d6d5e1786843e4c121c3dcc2b089",
+      "local_sha256": "aef8eada6ed993d7ec8c539b34f757ac5d40d6d5e1786843e4c121c3dcc2b089",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/style.css",
+      "local_file": "style.css",
+      "status": 200,
+      "normalized_sha256": "660d1a7c9d2152a17ab37af62dc9ac92a7ccaf9b3c9d974eb0f773b7d25295b4",
+      "local_sha256": "660d1a7c9d2152a17ab37af62dc9ac92a7ccaf9b3c9d974eb0f773b7d25295b4",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/assets/exodus-map.svg",
+      "local_file": "assets/exodus-map.svg",
+      "status": 200,
+      "normalized_sha256": "32c031fdaf25080b6bd9d600f50466c46f20b104f7314bdecbd2bf6b94480688",
+      "local_sha256": "32c031fdaf25080b6bd9d600f50466c46f20b104f7314bdecbd2bf6b94480688",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/assets/mark.svg",
+      "local_file": "assets/mark.svg",
+      "status": 200,
+      "normalized_sha256": "c928332e8a66bfa563709cc7e3f90492d2b20a4330bcbe8dde43eda038189ed9",
+      "local_sha256": "c928332e8a66bfa563709cc7e3f90492d2b20a4330bcbe8dde43eda038189ed9",
+      "matches_local_ignoring_line_endings": true
+    },
+    {
+      "platform": "surge",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/assets/mountain.svg",
+      "local_file": "assets/mountain.svg",
+      "status": 200,
+      "normalized_sha256": "8996e90775bf9dcecb16def486bcab492603e1242afb1ee64f0b133d9bfd5be9",
+      "local_sha256": "8996e90775bf9dcecb16def486bcab492603e1242afb1ee64f0b133d9bfd5be9",
+      "matches_local_ignoring_line_endings": true
+    }
+  ],
+  "all_public_files_match": true,
+  "visual_verification": {
+    "checked": "2026-12-05",
+    "performed": true,
+    "method": "Actual in-app browser viewport geometry, visual screenshots and UI interactions",
+    "responsiveMatrix": [
+      {
+        "actualWidth": 320,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "index.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sectionSiblingOverlaps": 0,
+        "sections": 14,
+        "width": 320
+      },
+      {
+        "actualWidth": 390,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "index.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sectionSiblingOverlaps": 0,
+        "sections": 14,
+        "width": 390
+      },
+      {
+        "actualWidth": 768,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "index.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sectionSiblingOverlaps": 0,
+        "sections": 14,
+        "width": 768
+      },
+      {
+        "actualWidth": 1440,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "index.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sectionSiblingOverlaps": 0,
+        "sections": 14,
+        "width": 1440
+      },
+      {
+        "actualWidth": 320,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-apostles.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 320
+      },
+      {
+        "actualWidth": 390,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-apostles.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 390
+      },
+      {
+        "actualWidth": 768,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-apostles.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 768
+      },
+      {
+        "actualWidth": 1440,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-apostles.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 1440
+      },
+      {
+        "actualWidth": 320,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-nicene.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 320
+      },
+      {
+        "actualWidth": 390,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-nicene.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 390
+      },
+      {
+        "actualWidth": 768,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-nicene.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 768
+      },
+      {
+        "actualWidth": 1440,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-nicene.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 1440
+      },
+      {
+        "actualWidth": 320,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-athanasian.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 320
+      },
+      {
+        "actualWidth": 390,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-athanasian.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 390
+      },
+      {
+        "actualWidth": 768,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-athanasian.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 768
+      },
+      {
+        "actualWidth": 1440,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "reader-athanasian.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 0,
+        "width": 1440
+      },
+      {
+        "actualWidth": 320,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "library.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 6,
+        "width": 320
+      },
+      {
+        "actualWidth": 390,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "library.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 6,
+        "width": 390
+      },
+      {
+        "actualWidth": 768,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "library.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 6,
+        "width": 768
+      },
+      {
+        "actualWidth": 1440,
+        "brokenImages": 0,
+        "clippedTextBlocks": 0,
+        "file": "library.html",
+        "headerOverlap": false,
+        "overflow": false,
+        "sections": 6,
+        "width": 1440
+      }
+    ],
+    "allResponsiveChecksPass": true,
+    "interactions": {
+      "tocOpenedAndJumpClosed": true,
+      "anchorHeadingClearOfStickyHeader": true,
+      "all24AnswersCollapsedAndExpanded": true,
+      "eightCorrectQuizAnswers": true,
+      "wrongAnswerCorrection": true,
+      "perspectiveSwitch": "中保：摩西有限，基督足够",
+      "storyNodeSelection": "终局 · 神与百姓永远同住",
+      "storyAutoplayAdvanced": true,
+      "storyAutoplayStopped": true,
+      "darkThemeAndLargeFontNoOverflowAt390px": true,
+      "reviewProgressPersisted": true,
+      "reviewStateReset": true
+    },
+    "creedChecks": [
+      {
+        "name": "apostles",
+        "revealed": true,
+        "keyboard": true,
+        "originalUnchanged": true
+      },
+      {
+        "name": "nicene",
+        "revealed": true,
+        "keyboard": true,
+        "originalUnchanged": true
+      },
+      {
+        "name": "athanasian",
+        "revealed": true,
+        "keyboard": true,
+        "originalUnchanged": true
+      }
+    ],
+    "consoleErrorsAndWarnings": [],
+    "screenshots": [
+      "qa/desktop.jpg",
+      "qa/mobile.jpg",
+      "qa/mobile-sermon.jpg"
+    ],
+    "limitations": "Physical device coverage, actual synthesized audio and physical print pagination are not claimed.",
+    "publicSites": [
+      {
+        "answers": 24,
+        "brokenImages": 0,
+        "firstVerse": "1 百姓见摩西迟延不下山，就大家聚集到亚伦那里，对他说：起来！为我们做神像，可以在我们前面引路；因为领我们出埃及地的那个摩西，我们不知道他遭了甚麽事。",
+        "overflow": false,
+        "sections": 14,
+        "title": "救赎我们的神要我们单单属于祂 · GTser",
+        "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/",
+        "verses": 35
+      },
+      {
+        "answers": 24,
+        "brokenImages": 0,
+        "firstVerse": "1 百姓见摩西迟延不下山，就大家聚集到亚伦那里，对他说：起来！为我们做神像，可以在我们前面引路；因为领我们出埃及地的那个摩西，我们不知道他遭了甚麽事。",
+        "overflow": false,
+        "sections": 14,
+        "title": "救赎我们的神要我们单单属于祂 · GTser",
+        "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/",
+        "verses": 35
+      }
+    ]
+  }
+}

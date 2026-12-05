@@ -249,5 +249,27 @@
     "qa/mobile.jpg",
     "qa/mobile-sermon.jpg"
   ],
-  "limitations": "Physical device coverage, actual synthesized audio and physical print pagination are not claimed."
+  "limitations": "Physical device coverage, actual synthesized audio and physical print pagination are not claimed.",
+  "publicSites": [
+    {
+      "answers": 24,
+      "brokenImages": 0,
+      "firstVerse": "1 百姓见摩西迟延不下山，就大家聚集到亚伦那里，对他说：起来！为我们做神像，可以在我们前面引路；因为领我们出埃及地的那个摩西，我们不知道他遭了甚麽事。",
+      "overflow": false,
+      "sections": 14,
+      "title": "救赎我们的神要我们单单属于祂 · GTser",
+      "url": "https://lord-day34-belong-to-god-20261205-v1-gtser.surge.sh/",
+      "verses": 35
+    },
+    {
+      "answers": 24,
+      "brokenImages": 0,
+      "firstVerse": "1 百姓见摩西迟延不下山，就大家聚集到亚伦那里，对他说：起来！为我们做神像，可以在我们前面引路；因为领我们出埃及地的那个摩西，我们不知道他遭了甚麽事。",
+      "overflow": false,
+      "sections": 14,
+      "title": "救赎我们的神要我们单单属于祂 · GTser",
+      "url": "https://08-ser-gt-je-personal-20261003.github.io/lord-day34-belong-to-god-20261205-v1-GTser/",
+      "verses": 35
+    }
+  ]
 }
